@@ -1,0 +1,14 @@
+{
+  "name": "oci-flare",
+  "private": true,
+  "version": "1.0.0",
+  "description": "OCI Flare - 运行在 Cloudflare Workers + D1 上的 OCI 多账号管理面板",
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.166.0"
+  }
+}
